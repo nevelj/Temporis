@@ -1,0 +1,12 @@
+{
+  "Classes": [
+    "TemporisAbilitySystemComponent",
+    "TemporisCharacterAttributes",
+    "TemporisCharacterBase",
+    "TemporisGameplayAbility"
+  ],
+  "Structs": [],
+  "Enums": [],
+  "Delegates": [],
+  "ScriptNames": {}
+}

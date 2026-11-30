@@ -1,0 +1,17 @@
+{
+  "BuildId": "60738873",
+  "Modules": {
+    "Temporis": {
+      "Classes": [
+        "TemporisAbilitySystemComponent",
+        "TemporisCharacterAttributes",
+        "TemporisCharacterBase",
+        "TemporisGameplayAbility"
+      ],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}

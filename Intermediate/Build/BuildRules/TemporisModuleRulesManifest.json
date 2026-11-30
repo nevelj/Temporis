@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\josh_\\Documents\\Unreal Projects\\Temporis\\Source\\Temporis\\Temporis.Build.cs",
+		"C:\\Users\\josh_\\Documents\\Unreal Projects\\Temporis\\Source\\Temporis.Target.cs",
+		"C:\\Users\\josh_\\Documents\\Unreal Projects\\Temporis\\Source\\TemporisEditor.Target.cs"
+	],
+	"EngineVersion": "5.9.0"
+}

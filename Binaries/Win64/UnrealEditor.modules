@@ -1,7 +1,7 @@
 {
-	"BuildId": "55116800",
+	"BuildId": "60738873",
 	"Modules": 
 	{
-		"GameAnimationSample": "UnrealEditor-GameAnimationSample.dll"
+		"Temporis": "UnrealEditor-Temporis.dll"
 	}
 }
