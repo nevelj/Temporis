@@ -1,8 +1,18 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "{3F9B229B-4605-C401-2130-B68FC06896B9}",
+	"EngineAssociation": "5.9",
 	"Category": "Samples",
 	"Description": "",
+	"Modules": [
+		{
+			"Name": "Temporis",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine"
+			]
+		}
+	],
 	"Plugins": [
 		{
 			"Name": "ModelingToolsEditorMode",

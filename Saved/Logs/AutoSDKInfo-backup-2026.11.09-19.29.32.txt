@@ -1,71 +1,71 @@
-[00:00:00.272] Setting temp directory to 'C:\Users\josh_\AppData\Local\Temp\UnrealBuildTool\e7ca92f1'
-[00:00:00.285]     Registering build platform: UnrealBuildTool.AndroidPlatformFactory
-[00:00:00.306] Unable to find valid SDK(s) for Android:
-[00:00:00.306]   Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
-[00:00:00.306]   Found AutoSdk Version, Required=r27c.
-[00:00:00.307]         Registering build platform: Android - buildable: False
-[00:00:00.311]     Registering build platform: UnrealBuildTool.IOSPlatformFactory
-[00:00:00.322] Unable to find valid SDK(s) for IOS:
-[00:00:00.322]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
-[00:00:00.322]   Found AutoSdk Version, Required=26.1.1.
-[00:00:00.322]         Registering build platform: IOS - buildable: False
-[00:00:00.323]     Registering build platform: UnrealBuildTool.LinuxPlatformFactory
-[00:00:00.326] Unable to find valid SDK(s) for Linux:
-[00:00:00.326]   Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
-[00:00:00.326]   Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
-[00:00:00.326]         Registering build platform: Linux - buildable: False
-[00:00:00.326]         Registering build platform: LinuxArm64 - buildable: False
-[00:00:00.326]     Registering build platform: UnrealBuildTool.MacPlatformFactory
-[00:00:00.328] Unable to find valid SDK(s) for Mac:
-[00:00:00.328]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
-[00:00:00.328]   Found AutoSdk Version, Required=26.1.1.
-[00:00:00.328]         Registering build platform: Mac - buildable: False
-[00:00:00.328]     Registering build platform: UnrealBuildTool.TVOSPlatformFactory
-[00:00:00.329] Unable to find valid SDK(s) for TVOS:
-[00:00:00.329]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
-[00:00:00.329]   Found AutoSdk Version, Required=26.1.1.
-[00:00:00.329]         Registering build platform: TVOS - buildable: False
-[00:00:00.329]     Registering build platform: UnrealBuildTool.WindowsPlatformFactory
-[00:00:00.335] Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
-[00:00:00.336] Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
-[00:00:00.336] Found Windows 10 SDK version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
-[00:00:00.336] Found Universal CRT version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
-[00:00:00.337] Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
-[00:00:00.337] Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
-[00:00:00.342] Win64 Installed SDK(s): MinVersion_Sdk=10.0.22621.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.26100.0, Version_AutoSdk=10.0.26100.0, CurrentVersion_AutoSdk=
-[00:00:00.342]         Registering build platform: Win64 - buildable: True
-[00:00:00.342]     Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
-[00:00:00.342]         Registering build platform: VisionOS - buildable: False
-[00:00:00.342]     Registering build platform: UnrealBuildTool.WasmPlatformFactory
-[00:00:00.346] Wasm emsdk: C:\Program Files\Epic Games\UE_5.9\Engine\Platforms\Wasm\NoEmsdk (none found; not an AutoSDK folder)
-[00:00:00.349] Wasm needs emscripten 6.0.10 (emsdk). Set WASM_EMSDK_ROOT (or EMSDK) to an emsdk folder with 'emsdk install 6.0.10' and 'emsdk activate 6.0.10' done, or place it at $(UE_SDKS_ROOT)/HostWin64/Wasm/6.0.10 (or its Emscripten subfolder). Looked at: C:\Program Files\Epic Games\UE_5.9\Engine\Platforms\Wasm\NoEmsdk (installed version: none)
-[00:00:00.349] Unable to find valid SDK(s) for Wasm:
-[00:00:00.349]   Found Sdk Version, Required=6.0.10.
-[00:00:00.349]   Found AutoSdk Version, Required=6.0.10.
-[00:00:00.350] Wasm needs emscripten 6.0.10 (emsdk). Set WASM_EMSDK_ROOT (or EMSDK) to an emsdk folder with 'emsdk install 6.0.10' and 'emsdk activate 6.0.10' done, or place it at $(UE_SDKS_ROOT)/HostWin64/Wasm/6.0.10 (or its Emscripten subfolder). Looked at: C:\Program Files\Epic Games\UE_5.9\Engine\Platforms\Wasm\NoEmsdk (installed version: none)
-[00:00:00.350]         Registering build platform: Wasm - buildable: False
-[00:00:00.354] ##PlatformValidate: Win64 VALID 10.0.26100.0
-[00:00:00.354] ##PlatformValidate: Mac INVALID 26.1.1
-[00:00:00.354] ##PlatformValidate: IOS INVALID 26.1.1
-[00:00:00.354] ##PlatformValidate: Android INVALID r27c
-[00:00:00.354] ##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
-[00:00:00.354] ##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
-[00:00:00.354] ##PlatformValidate: TVOS INVALID 26.1.1
-[00:00:00.354] ##PlatformValidate: VisionOS INVALID <UNKNOWN>
-[00:00:00.354] ##PlatformValidate: Wasm INVALID 6.0.10
-[00:00:00.354] Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
-[00:00:00.354] Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
-[00:00:00.359] WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
-[00:00:00.359] 
-[00:00:00.359] Result: Succeeded
-[00:00:00.361] 
-[00:00:00.361] Timeline:
-[00:00:00.362] [  0.200]  +0.235 UnrealBuildTool
-[00:00:00.362]    0.200          [  0.202]  +0.225 Main
-[00:00:00.362]    0.200             0.202          [  0.232]  +0.068 XmlConfig.ReadConfigFiles()
-[00:00:00.362]    0.200             0.202          [  0.313]  +0.030 AddTelemetry
-[00:00:00.362]    0.200             0.202          [  0.349]  +0.000 SingleInstanceMutex.Acquire()
-[00:00:00.363]    0.200             0.202          [  0.349]  +0.077 RegisterPlatforms
-[00:00:00.363]    0.200             0.202             0.349          [  0.349]  +0.077 UEBuildPlatform.RegisterPlatforms()
-[00:00:00.363]    0.200          [  0.431]  +0.001 FileMetadataPrefetch.Stop()
-[00:00:00.363]    0.200          [  0.432]  +0.002 TelemetryService.FlushEvents
+[00:00:00.255] Setting temp directory to 'C:\Users\josh_\AppData\Local\Temp\UnrealBuildTool\e7ca92f1'
+[00:00:00.267]     Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+[00:00:00.288] Unable to find valid SDK(s) for Android:
+[00:00:00.288]   Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
+[00:00:00.288]   Found AutoSdk Version, Required=r27c.
+[00:00:00.289]         Registering build platform: Android - buildable: False
+[00:00:00.292]     Registering build platform: UnrealBuildTool.IOSPlatformFactory
+[00:00:00.305] Unable to find valid SDK(s) for IOS:
+[00:00:00.305]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+[00:00:00.305]   Found AutoSdk Version, Required=26.1.1.
+[00:00:00.305]         Registering build platform: IOS - buildable: False
+[00:00:00.305]     Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+[00:00:00.308] Unable to find valid SDK(s) for Linux:
+[00:00:00.308]   Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
+[00:00:00.308]   Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
+[00:00:00.309]         Registering build platform: Linux - buildable: False
+[00:00:00.309]         Registering build platform: LinuxArm64 - buildable: False
+[00:00:00.309]     Registering build platform: UnrealBuildTool.MacPlatformFactory
+[00:00:00.311] Unable to find valid SDK(s) for Mac:
+[00:00:00.311]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+[00:00:00.311]   Found AutoSdk Version, Required=26.1.1.
+[00:00:00.311]         Registering build platform: Mac - buildable: False
+[00:00:00.311]     Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+[00:00:00.312] Unable to find valid SDK(s) for TVOS:
+[00:00:00.312]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+[00:00:00.312]   Found AutoSdk Version, Required=26.1.1.
+[00:00:00.312]         Registering build platform: TVOS - buildable: False
+[00:00:00.312]     Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+[00:00:00.319] Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+[00:00:00.319] Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+[00:00:00.320] Found Windows 10 SDK version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:00.320] Found Universal CRT version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:00.320] Found Windows 10 SDK version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:00.320] Found Universal CRT version 10.0.26100.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:00.325] Win64 Installed SDK(s): MinVersion_Sdk=10.0.22621.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.26100.0, Version_AutoSdk=10.0.26100.0, CurrentVersion_AutoSdk=
+[00:00:00.325]         Registering build platform: Win64 - buildable: True
+[00:00:00.326]     Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+[00:00:00.326]         Registering build platform: VisionOS - buildable: False
+[00:00:00.326]     Registering build platform: UnrealBuildTool.WasmPlatformFactory
+[00:00:00.332] Wasm emsdk: C:\Program Files\Epic Games\UE_5.9\Engine\Platforms\Wasm\NoEmsdk (none found; not an AutoSDK folder)
+[00:00:00.336] Wasm needs emscripten 6.0.10 (emsdk). Run 'emsdk install 6.0.10' and 'emsdk activate 6.0.10', then either add --permanent to the activate (sets EMSDK for new processes) or set WASM_EMSDK_ROOT to that emsdk folder (keeps another EMSDK for other projects), and restart the editor. With AutoSDK, place it at $(UE_SDKS_ROOT)/HostWin64/Wasm/6.0.10 (or its Emscripten subfolder) and leave both unset. See Engine/Platforms/Wasm/Docs/GettingStarted.md section 2. Looked at: C:\Program Files\Epic Games\UE_5.9\Engine\Platforms\Wasm\NoEmsdk (installed version: none)
+[00:00:00.339] Unable to find valid SDK(s) for Wasm:
+[00:00:00.339]   Found Sdk Version, Required=6.0.10.
+[00:00:00.339]   Found AutoSdk Version, Required=6.0.10.
+[00:00:00.340] Wasm needs emscripten 6.0.10 (emsdk). Run 'emsdk install 6.0.10' and 'emsdk activate 6.0.10', then either add --permanent to the activate (sets EMSDK for new processes) or set WASM_EMSDK_ROOT to that emsdk folder (keeps another EMSDK for other projects), and restart the editor. With AutoSDK, place it at $(UE_SDKS_ROOT)/HostWin64/Wasm/6.0.10 (or its Emscripten subfolder) and leave both unset. See Engine/Platforms/Wasm/Docs/GettingStarted.md section 2. Looked at: C:\Program Files\Epic Games\UE_5.9\Engine\Platforms\Wasm\NoEmsdk (installed version: none)
+[00:00:00.340]         Registering build platform: Wasm - buildable: False
+[00:00:00.344] ##PlatformValidate: Win64 VALID 10.0.26100.0
+[00:00:00.344] ##PlatformValidate: Mac INVALID 26.1.1
+[00:00:00.344] ##PlatformValidate: IOS INVALID 26.1.1
+[00:00:00.344] ##PlatformValidate: Android INVALID r27c
+[00:00:00.344] ##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
+[00:00:00.344] ##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
+[00:00:00.345] ##PlatformValidate: TVOS INVALID 26.1.1
+[00:00:00.345] ##PlatformValidate: VisionOS INVALID <UNKNOWN>
+[00:00:00.345] ##PlatformValidate: Wasm INVALID 6.0.10
+[00:00:00.345] Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
+[00:00:00.345] Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
+[00:00:00.349] WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+[00:00:00.349] 
+[00:00:00.349] Result: Succeeded
+[00:00:00.352] 
+[00:00:00.352] Timeline:
+[00:00:00.353] [  0.201]  +0.220 UnrealBuildTool
+[00:00:00.353]    0.201          [  0.203]  +0.209 Main
+[00:00:00.353]    0.201             0.203          [  0.233]  +0.044 XmlConfig.ReadConfigFiles()
+[00:00:00.353]    0.201             0.203          [  0.291]  +0.030 AddTelemetry
+[00:00:00.353]    0.201             0.203          [  0.327]  +0.000 SingleInstanceMutex.Acquire()
+[00:00:00.353]    0.201             0.203          [  0.328]  +0.084 RegisterPlatforms
+[00:00:00.353]    0.201             0.203             0.328          [  0.328]  +0.084 UEBuildPlatform.RegisterPlatforms()
+[00:00:00.353]    0.201          [  0.416]  +0.001 FileMetadataPrefetch.Stop()
+[00:00:00.353]    0.201          [  0.418]  +0.003 TelemetryService.FlushEvents
