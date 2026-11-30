@@ -1,0 +1,11 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.Temporis.gen.cpp.obj": [
+			"Temporis.init.gen.cpp.obj",
+			"TemporisAbilitySystemComponent.gen.cpp.obj",
+			"TemporisCharacterAttributes.gen.cpp.obj",
+			"TemporisCharacterBase.gen.cpp.obj"
+		]
+	}
+}

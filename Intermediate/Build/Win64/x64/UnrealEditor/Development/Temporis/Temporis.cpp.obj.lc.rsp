@@ -1,0 +1,14 @@
+"C:/Users/josh_/Documents/Unreal Projects/Temporis/Source/Temporis/Temporis.cpp"
+@"C:/Users/josh_/Documents/Unreal Projects/Temporis/Intermediate/Build/Win64/x64/UnrealEditor/Development/Temporis/Temporis.Shared.rsp"
+/FI"C:/Users/josh_/Documents/Unreal Projects/Temporis/Intermediate/Build/Win64/x64/TemporisEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h"
+/FI"C:/Users/josh_/Documents/Unreal Projects/Temporis/Intermediate/Build/Win64/x64/UnrealEditor/Development/Temporis/Definitions.Temporis.h"
+/Yu"C:/Users/josh_/Documents/Unreal Projects/Temporis/Intermediate/Build/Win64/x64/TemporisEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h"
+/Fp"C:/Users/josh_/Documents/Unreal Projects/Temporis/Intermediate/Build/Win64/x64/TemporisEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_6.h.pch"
+/Fo"C:\Users\josh_\Documents\Unreal Projects\Temporis\Intermediate\Build\Win64\x64\UnrealEditor\Development\Temporis\Temporis.cpp.lc.obj"
+/experimental:log "C:/Users/josh_/Documents/Unreal Projects/Temporis/Intermediate/Build/Win64/x64/UnrealEditor/Development/Temporis/Temporis.cpp.sarif"
+/sourceDependencies"C:\Users\josh_\Documents\Unreal Projects\Temporis\Intermediate\Build\Win64\x64\UnrealEditor\Development\Temporis\Temporis.cpp.lc.dep.json"
+/nologo
+/TP
+/GR-
+/std:c++20
+/wd5054

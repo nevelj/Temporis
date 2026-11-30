@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\.gitignore" />
+    <None Include="..\..\.vsconfig" />
+    <None Include="..\..\Automation_Temporis.slnx" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultDeviceProfiles.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGameplayTags.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultNetworkPrediction.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\README.md" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Temporis.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\TemporisEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Source\Temporis">
+      <UniqueIdentifier>{7DDB352B-AB2A-33B1-A7AF-2C2EE3B97D5B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Temporis\AbilitySystem">
+      <UniqueIdentifier>{CA31E601-A013-3463-B4B8-4E1C1AFEBE95}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Temporis\AbilitySystem\TemporisCharacterBase.cpp">
+      <Filter>Source\Temporis\AbilitySystem</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Temporis\AbilitySystem\TemporisCharacterBase.h">
+      <Filter>Source\Temporis\AbilitySystem</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\Temporis\Temporis.Build.cs">
+      <Filter>Source\Temporis</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Temporis\Temporis.cpp">
+      <Filter>Source\Temporis</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Temporis\Temporis.h">
+      <Filter>Source\Temporis</Filter>
+    </ClInclude>
+    <None Include="..\..\Temporis.slnx" />
+    <None Include="..\..\Temporis.uproject" />
+  </ItemGroup>
+</Project>

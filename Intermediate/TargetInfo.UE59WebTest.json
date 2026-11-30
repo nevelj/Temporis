@@ -1,0 +1,44 @@
+{
+	"Targets": [
+		{
+			"Name": "ChaosTestHarness",
+			"Path": "..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.9\\Engine\\Source\\Developer\\ChaosTestHarness\\ChaosTestHarness.Target.cs",
+			"Type": "Program"
+		},
+		{
+			"Name": "LiveLinkHub",
+			"Path": "..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.9\\Engine\\Source\\Programs\\LiveLinkHub\\Source\\LiveLinkHub.Target.cs",
+			"Type": "Editor"
+		},
+		{
+			"Name": "DotNetPerforceLib",
+			"Path": "..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.9\\Engine\\Source\\Programs\\Shared\\EpicGames.Perforce.Native\\DotNetPerforceLib.Target.cs",
+			"Type": "Program"
+		},
+		{
+			"Name": "UnrealCanvasApp",
+			"Path": "..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.9\\Engine\\Source\\Programs\\UnrealCanvasApp\\Source\\UnrealCanvasApp.Target.cs",
+			"Type": "Editor"
+		},
+		{
+			"Name": "IoStoreOnDemandTests",
+			"Path": "..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.9\\Engine\\Source\\Runtime\\Experimental\\IoStore\\Tests\\IoStoreOnDemandTests.Target.cs",
+			"Type": "Program"
+		},
+		{
+			"Name": "EventLoopUnitTests",
+			"Path": "..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.9\\Engine\\Source\\Runtime\\Online\\EventLoopTests\\EventLoopUnitTests.Target.cs",
+			"Type": "Program"
+		},
+		{
+			"Name": "UnrealEditor",
+			"Path": "..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.9\\Engine\\Source\\UnrealEditor.Target.cs",
+			"Type": "Editor"
+		},
+		{
+			"Name": "UnrealGame",
+			"Path": "..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.9\\Engine\\Source\\UnrealGame.Target.cs",
+			"Type": "Game"
+		}
+	]
+}

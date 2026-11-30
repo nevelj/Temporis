@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Temporis",
+			"Path": "..\\Source\\Temporis.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "TemporisEditor",
+			"Path": "..\\Source\\TemporisEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
